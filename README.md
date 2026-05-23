@@ -8,7 +8,7 @@
 
 ### 1. 下载
 
-从 [Releases](https://github.com/YOUR_USER/system_hardware_io/releases) 下载对应内核版本的 `.kpm` 文件：
+从 [Releases](https://github.com/LiarScapegoat/systemhardwareio/releases) 下载对应内核版本的 `.kpm` 文件：
 
 - `android12-5.10` → 系统为 Android 12，内核 5.10.x
 - `android13-5.15` → 系统为 Android 13，内核 5.15.x
