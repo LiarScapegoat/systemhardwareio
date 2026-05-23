@@ -1,0 +1,17 @@
+# Build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+*.kpm
+.tmp_versions/
+modules.order
+
+# Other projects in workspace
+game/
+web_search_cli/
+skills/
+.scratch/
